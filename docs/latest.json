@@ -1,0 +1,11 @@
+{
+  "version": "1.3.0",
+  "tag": "v1.3.0",
+  "published_at": "2026-12-07T15:50:00-04:00",
+  "installer_url": "https://github.com/fquivera/fyscolgate-releases/releases/download/v1.3.0/FysColgate-Setup-v1.3.0.exe",
+  "installer_sha256": "33703b62e150f78f06f831a5a34fb7dfb00be4cd41bc581985ddac010c0c678b",
+  "portable_url": "https://github.com/fquivera/fyscolgate-releases/releases/download/v1.3.0/fyscolgate-windows-x64.zip",
+  "portable_sha256": "834bfe3bf60921db88698ee4528df2c9b62458bdca86cc96768b0cc4123807e",
+  "sha256sums_url": "https://github.com/fquivera/fyscolgate-releases/releases/download/v1.3.0/SHA256SUMS.txt",
+  "notes": "Instalador llave en mano para Windows x64 con cliente Firebird x64 integrado, prueba de conexión en Configuración y cierre mensual con snapshots ZIP + SHA-256."
+}
